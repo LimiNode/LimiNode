@@ -8,6 +8,8 @@ My interests aren't limited to code — they extend to cognition, psychology, ph
 
 📡 Follow the experiments on [Telegram](https://t.me/LimiNodeLab).
 
+🌐 [Website](https://liminode.github.io/) · [Projects](https://liminode.github.io/projects/) · [Journal](https://liminode.github.io/journal/) · [Support](https://liminode.github.io/support/)
+
 ### 🔬 What Happens in the Lab?
 
 - **C++ & Systems** — libraries, frameworks, desktop applications, and developer tools.
